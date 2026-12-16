@@ -2,6 +2,10 @@
 
 A Windows desktop graphics editor built with C# and Windows Forms. The project combines an interactive drawing interface with classic rasterization algorithms, editable shape objects, and 2D geometric transformations.
 
+![Graphics editor architecture](docs/graphics-editor-architecture.svg)
+
+*The image above is an architecture illustration based on the source code, not a captured application screenshot.*
+
 ## Highlights
 
 - Drawing tools for freehand pencil, lines, rectangles, rounded rectangles, squares, ellipses, circles, polygons, triangles, quadrilaterals, arcs, sectors, half-circles, quarter-circles, and segments.
@@ -26,10 +30,10 @@ The editor is designed to demonstrate how raster algorithms and geometric transf
 
 ```text
 .
-├── Program.cs           # Windows Forms entry point
-├── MsPaint.csproj       # .NET Windows Forms project configuration
-├── EditorUI.cs          # Interface construction and interaction wiring
-└── CircleRectangular.cs # Shape model, drawing tools and graphics algorithms
+├── Program.cs
+├── MsPaint.csproj
+├── EditorUI.cs
+└── CircleRectangular.cs
 ```
 
 ## Run
@@ -50,8 +54,8 @@ dotnet publish -c Release
 
 ## Academic context
 
-This project is intended to demonstrate computer-graphics concepts in a usable desktop editor. It is not a claim of feature-for-feature compatibility with Microsoft Paint.
+This project demonstrates computer-graphics concepts in a usable desktop editor. It is not a claim of feature-for-feature compatibility with Microsoft Paint.
 
-## Current repository notes
+## Next engineering steps
 
-The solution currently keeps most graphics/editor implementation in the main source files. The next maintainability improvement would be to split the document model, raster algorithms, tools, and UI into focused modules while preserving the existing behavior.
+The current implementation keeps much of the editor and graphics logic in a small number of source files. A future refactor could separate the document model, raster algorithms, tools, and UI while preserving existing behavior. The repository also contains a Visual Studio user-specific project settings file; it should remain local rather than being committed by contributors.
