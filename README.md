@@ -2,14 +2,6 @@
 
 A Windows desktop graphics editor built with C# and Windows Forms. The project combines an interactive drawing interface with classic rasterization algorithms, editable shape objects, and 2D geometric transformations.
 
-![Graphics editor architecture](docs/graphics-editor-architecture.svg)
-
-*The image above is an architecture illustration based on the source code, not a captured application screenshot.*
-
-![Illustrative editor interface](docs/editor-interface-concept.svg)
-
-*Interface concept for documentation. This is not a screenshot captured from the running WinForms application.*
-
 ## Highlights
 
 - Drawing tools for freehand pencil, lines, rectangles, rounded rectangles, squares, ellipses, circles, polygons, triangles, quadrilaterals, arcs, sectors, half-circles, quarter-circles, and segments.
